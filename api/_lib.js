@@ -17,11 +17,18 @@ const ADMIN_PASSWORD = process.env.ADMIN_PASSWORD || 'OlgaLashes2026!';
 const SECRET         = process.env.ADMIN_SECRET || ADMIN_PASSWORD || 'olga-fallback-secret';
 const BLOB_TOKEN     = process.env.BLOB_READ_WRITE_TOKEN || '';
 const CONTENT_KEY    = 'content.json';
-const DEFAULT_PATH   = path.join(process.cwd(), 'data', 'content.default.json');
 const LOCAL_CONTENT  = path.join(process.cwd(), 'data', 'content.local.json'); // dev write target
 
+let _defaults = null;
 function readDefault() {
-  try { return JSON.parse(fs.readFileSync(DEFAULT_PATH, 'utf8')); } catch (_) { return {}; }
+  if (_defaults) return _defaults;
+  // require() so Vercel bundles the seed file into every function
+  try { _defaults = require('../data/content.default.json'); }
+  catch (_) {
+    try { _defaults = JSON.parse(fs.readFileSync(path.join(process.cwd(), 'data', 'content.default.json'), 'utf8')); }
+    catch (__) { _defaults = {}; }
+  }
+  return _defaults;
 }
 
 /* ---------- auth (signed cookie, no DB) ---------- */
