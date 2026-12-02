@@ -15,8 +15,7 @@ const path = require('path');
 const ADMIN_USER     = process.env.ADMIN_USER || 'admin';
 const ADMIN_PASSWORD = process.env.ADMIN_PASSWORD || 'OlgaLashes2026!';
 const SECRET         = process.env.ADMIN_SECRET || ADMIN_PASSWORD || 'olga-fallback-secret';
-const BLOB_TOKEN     = process.env.BLOB_READ_WRITE_TOKEN || '';
-const CONTENT_KEY    = 'content.json';
+const BLOB_TOKEN     = process.env.BLOB_READ_WRITE_TOKEN || process.env.OLGA_READ_WRITE_TOKEN || '';const CONTENT_KEY    = 'content.json';
 const LOCAL_CONTENT  = path.join(process.cwd(), 'data', 'content.local.json'); // dev write target
 
 let _defaults = null;
