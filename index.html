@@ -299,6 +299,9 @@
   .field select option{background:var(--ink);color:var(--sand)}
   .foot-form .btn{width:100%;margin-top:6px}
   .foot-bottom{text-align:center;margin-top:56px;padding-top:24px;border-top:1px solid rgba(205,184,156,.16);font-size:.85rem;color:var(--taupe)}
+  .foot-legal{margin-top:10px}
+  .foot-legal a{color:var(--taupe);text-decoration:none;border-bottom:1px solid rgba(205,184,156,.4);padding-bottom:1px;transition:.25s}
+  .foot-legal a:hover{color:var(--gold)}
 
   /* ===== Modal ===== */
   .modal-ov{position:fixed;inset:0;background:rgba(50,42,34,.6);backdrop-filter:blur(4px);z-index:200;display:none;align-items:center;justify-content:center;padding:20px}
@@ -556,6 +559,7 @@
   </div>
   <div class="foot-bottom">
     <span data-i18n="foot_rights">© 2026 Olga Skrypnyk Beauty Studio · Permanent Make-up Berlin · Alle Rechte vorbehalten.</span>
+    <div class="foot-legal"><a href="/datenschutz" data-i18n="nav_privacy">Datenschutz</a></div>
   </div>
 </footer>
 
@@ -696,7 +700,7 @@ let I18N = {
     foot_f_eyebrow:'Anfrage',foot_f_title:'Termin anfragen',
     f_name:'Name',f_name_ph:'Ihr Name',f_phone:'Telefon',f_phone_ph:'+49 ...',f_service:'Behandlung',f_submit:'Anfrage senden',
     f_sending:'Wird gesendet …',f_error:'Senden fehlgeschlagen. Bitte versuchen Sie es erneut oder rufen Sie mich direkt an.',
-    foot_rights:'© 2026 Olga Skrypnyk Beauty Studio · Wimpern & Augenbrauen · Alle Rechte vorbehalten.',
+    foot_rights:'© 2026 Olga Skrypnyk Beauty Studio · Wimpern & Augenbrauen · Alle Rechte vorbehalten.',nav_privacy:'Datenschutz',
     m_eyebrow:'Terminanfrage',m_title:'Jetzt buchen',m_sub:'Ich melde mich persönlich bei Ihnen, um Ihren Wunschtermin zu bestätigen.',
     m_submit:'Anfrage absenden',m_ok_title:'Vielen Dank!',m_ok_sub:'Ihre Anfrage ist eingegangen. Ich melde mich in Kürze bei Ihnen.',m_ok_btn:'Schließen',
     lb_hint:'Zum Zoomen tippen · ziehen zum Bewegen'
@@ -730,7 +734,7 @@ let I18N = {
     foot_f_eyebrow:'Заявка',foot_f_title:'Записатися на процедуру',
     f_name:'Ім’я',f_name_ph:'Ваше ім’я',f_phone:'Телефон',f_phone_ph:'+49 ...',f_service:'Процедура',f_submit:'Надіслати заявку',
     f_sending:'Надсилаємо …',f_error:'Не вдалося надіслати. Спробуйте ще раз або зателефонуйте напряму.',
-    foot_rights:'© 2026 Olga Skrypnyk Beauty Studio · Вії та брови · Усі права захищено.',
+    foot_rights:'© 2026 Olga Skrypnyk Beauty Studio · Вії та брови · Усі права захищено.',nav_privacy:'Політика конфіденційності',
     m_eyebrow:'Заявка на запис',m_title:'Записатися',m_sub:'Я особисто зв’яжуся з вами, щоб підтвердити бажаний час.',
     m_submit:'Надіслати заявку',m_ok_title:'Дякую!',m_ok_sub:'Вашу заявку отримано. Я зв’яжуся з вами найближчим часом.',m_ok_btn:'Закрити',
     lb_hint:'Торкніться, щоб збільшити · тягніть, щоб рухати'
