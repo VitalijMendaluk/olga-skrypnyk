@@ -1,0 +1,9 @@
+{
+  "name": "olga-skrypnyk",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Olga Skrypnyk Beauty Studio — Website + Admin (Vercel Blob storage)",
+  "dependencies": {
+    "@vercel/blob": "^2.9.0"
+  }
+}

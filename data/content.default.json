@@ -1,0 +1,552 @@
+{
+  "texts": {
+    "de": {
+      "nav_about": "Über mich",
+      "nav_adv": "Vorteile",
+      "nav_price": "Preise",
+      "nav_rev": "Bewertungen",
+      "nav_faq": "FAQ",
+      "nav_contact": "Kontakt",
+      "usp_eyebrow": "Wimpern & Augenbrauen · Studio",
+      "usp_title": "Ein Blick, der jeden Morgen <em>schon perfekt ist</em>",
+      "usp_sub": "Professionelle Wimpernverlängerung, Lifting und Augenbrauen — natürlich, präzise und individuell auf Ihre Augenform abgestimmt. Wach aufwachen, ganz ohne Mascara.",
+      "usp_cta1": "Termin buchen",
+      "usp_cta2": "Mehr erfahren",
+      "usp_badge1": "Jahre Erfahrung",
+      "usp_badge2": "zufriedene Kundinnen",
+      "usp_scroll": "Mehr",
+      "photo_hero": "Foto / Portfolio",
+      "ba_before": "Vorher",
+      "ba_after": "Nachher",
+      "hero_hi": "Herzlich willkommen",
+      "hero_title": "Wimpern & Augenbrauen mit Erfahrung und Leidenschaft",
+      "about_p1": "Willkommen bei Olga Perfect Lashes — Ihrer Adresse für professionelle Wimpern- und Augenbrauenbehandlungen. Seit rund 7 Jahren widme ich mich mit großer Leidenschaft der professionellen Wimpernverlängerung und habe dabei umfangreiche Erfahrung mit unterschiedlichen Techniken, Looks und individuellen Augenformen gesammelt.",
+      "about_p2": "Mein Ziel ist es, die natürliche Schönheit jeder Kundin zu unterstreichen und einen Look zu kreieren, der perfekt zu ihrer Persönlichkeit, ihrem Stil und ihren Wünschen passt — vom dezenten, natürlichen Look bis hin zu ausdrucksstarkem Mega Volume.",
+      "about_p3": "Qualität, Präzision und ein professionelles Ergebnis stehen bei mir an erster Stelle. Mein Studio soll ein Ort sein, an dem Sie sich wohlfühlen, entspannen und sich auf eine Behandlung mit viel Liebe zum Detail verlassen können.",
+      "hero_btn1": "Termin buchen",
+      "hero_btn2": "Preise ansehen",
+      "photo_ph": "Foto von Olga",
+      "adv_eyebrow": "Warum ich",
+      "adv_title": "Meine Vorteile in Zahlen",
+      "adv_lead": "Erfahrung, die man sieht — und Vertrauen, das man spürt.",
+      "adv1": "Jahre Erfahrung mit Wimpern & Brauen",
+      "adv2": "zufriedene Kundinnen",
+      "adv3": "Hygiene & hochwertige Materialien",
+      "adv4": "Zertifikate & Fortbildungen",
+      "price_eyebrow": "Preisliste",
+      "price_title": "Meine Behandlungen",
+      "price_lead": "Transparente Preise. Jede Behandlung wird individuell auf Ihre Augenform und Ihren gewünschten Look abgestimmt.",
+      "for_label": "Für wen:",
+      "book_btn": "Termin buchen",
+      "se_title": "Zusätzliche Leistungen",
+      "se_note": "Auffüllen ist nur möglich, wenn noch mindestens 40–50 % der Wimpernverlängerung vorhanden sind. Andernfalls wird eine Neuanlage berechnet.",
+      "proc1_name": "Powder Brows",
+      "proc1_for": "für alle, die volle, natürlich schattierte Augenbrauen ohne tägliches Nachzeichnen möchten.",
+      "proc2_name": "Aquarell Lippen",
+      "proc2_for": "für blasse oder konturlose Lippen — sanfte Farbe und Frische ganz ohne Lippenstift.",
+      "proc3_name": "Eyeliner / Wimpernkranz",
+      "proc3_for": "für einen ausdrucksstarken, wachen Blick — dezent verdichtet oder als feiner Lidstrich.",
+      "proc4_name": "Microblading",
+      "proc4_for": "für dünne oder lückenhafte Brauen — feine Härchen-Technik für ein ultra-natürliches Ergebnis.",
+      "rev_eyebrow": "Bewertungen",
+      "rev_title": "Was meine Kundinnen sagen",
+      "rev_lead": "Echte Stimmen von Frauen, die ihren Blick in den Spiegel wieder lieben.",
+      "faq_eyebrow": "FAQ",
+      "faq_title": "Häufige Fragen",
+      "faq_lead": "Alles, was Sie vor Ihrem Termin wissen möchten.",
+      "foot_c_eyebrow": "Kontakt",
+      "foot_c_title": "So erreichen Sie mich",
+      "c_address": "Adresse",
+      "c_phone": "Telefon",
+      "foot_f_eyebrow": "Anfrage",
+      "foot_f_title": "Termin anfragen",
+      "f_name": "Name",
+      "f_name_ph": "Ihr Name",
+      "f_phone": "Telefon",
+      "f_phone_ph": "+49 ...",
+      "f_service": "Behandlung",
+      "f_submit": "Anfrage senden",
+      "f_sending": "Wird gesendet …",
+      "f_error": "Senden fehlgeschlagen. Bitte versuchen Sie es erneut oder rufen Sie mich direkt an.",
+      "foot_rights": "© 2026 Olga Skrypnyk Beauty Studio · Wimpern & Augenbrauen · Alle Rechte vorbehalten.",
+      "m_eyebrow": "Terminanfrage",
+      "m_title": "Jetzt buchen",
+      "m_sub": "Ich melde mich persönlich bei Ihnen, um Ihren Wunschtermin zu bestätigen.",
+      "m_submit": "Anfrage absenden",
+      "m_ok_title": "Vielen Dank!",
+      "m_ok_sub": "Ihre Anfrage ist eingegangen. Ich melde mich in Kürze bei Ihnen.",
+      "m_ok_btn": "Schließen",
+      "lb_hint": "Zum Zoomen tippen · ziehen zum Bewegen"
+    },
+    "ua": {
+      "nav_about": "Про мене",
+      "nav_adv": "Переваги",
+      "nav_price": "Ціни",
+      "nav_rev": "Відгуки",
+      "nav_faq": "Питання",
+      "nav_contact": "Контакти",
+      "usp_eyebrow": "Вії та брови · Студія",
+      "usp_title": "Погляд, що <em>вже досконалий</em> щоранку",
+      "usp_sub": "Професійне нарощування вій, ламінування та брови — природно, точно й індивідуально під форму ваших очей. Прокидайтеся з виразним поглядом зовсім без туші.",
+      "usp_cta1": "Записатися на процедуру",
+      "usp_cta2": "Читати далі",
+      "usp_badge1": "років досвіду",
+      "usp_badge2": "задоволених клієнток",
+      "usp_scroll": "Далі",
+      "photo_hero": "Фото / Портфоліо",
+      "ba_before": "До",
+      "ba_after": "Після",
+      "hero_hi": "Ласкаво просимо",
+      "hero_title": "Вії та брови з досвідом і любов’ю",
+      "about_p1": "Ласкаво просимо до Olga Perfect Lashes — вашого місця для професійного нарощування вій та догляду за бровами. Уже близько 7 років я з великою любов’ю займаюся професійним нарощуванням вій і за цей час здобула ґрунтовний досвід у різних техніках, образах та роботі з індивідуальною формою очей.",
+      "about_p2": "Моя мета — підкреслити природну красу кожної клієнтки та створити образ, що ідеально пасує її особистості, стилю й побажанням — від делікатного природного вигляду до виразного Mega Volume.",
+      "about_p3": "Якість, точність і професійний результат для мене на першому місці. Моя студія — це місце, де ви почуваєтеся комфортно, розслабляєтеся й можете довіритися дбайливій роботі з увагою до кожної деталі.",
+      "hero_btn1": "Записатися",
+      "hero_btn2": "Переглянути ціни",
+      "photo_ph": "Фото Ольги",
+      "adv_eyebrow": "Чому я",
+      "adv_title": "Мої переваги в цифрах",
+      "adv_lead": "Досвід, який видно — і довіра, яку відчуваєш.",
+      "adv1": "років досвіду з віями та бровами",
+      "adv2": "задоволених клієнток",
+      "adv3": "гігієна та якісні матеріали",
+      "adv4": "сертифікатів і курсів підвищення",
+      "price_eyebrow": "Прайс-лист",
+      "price_title": "Мої процедури",
+      "price_lead": "Прозорі ціни. Кожна процедура індивідуально підбирається під форму ваших очей і бажаний образ.",
+      "for_label": "Для кого:",
+      "book_btn": "Записатися",
+      "se_title": "Додаткові послуги",
+      "se_note": "Корекція можлива лише за наявності щонайменше 40–50 % нарощених вій. Інакше розраховується як нове нарощування.",
+      "proc1_name": "Пудрові брови",
+      "proc1_for": "для всіх, хто хоче густі, природно затушовані брови без щоденного підмальовування.",
+      "proc2_name": "Акварельні губи",
+      "proc2_for": "для блідих або без контуру губ — ніжний колір і свіжість зовсім без помади.",
+      "proc3_name": "Стрілки / Міжвійковий простір",
+      "proc3_for": "для виразного, відкритого погляду — делікатне заповнення або тонка стрілка.",
+      "proc4_name": "Мікроблейдинг",
+      "proc4_for": "для тонких або з прогалинами брів — техніка волосків для ультраприродного результату.",
+      "rev_eyebrow": "Відгуки",
+      "rev_title": "Що кажуть мої клієнтки",
+      "rev_lead": "Справжні голоси жінок, які знову люблять свій погляд у дзеркалі.",
+      "faq_eyebrow": "Питання",
+      "faq_title": "Часті запитання",
+      "faq_lead": "Усе, що ви хочете знати перед своїм візитом.",
+      "foot_c_eyebrow": "Контакти",
+      "foot_c_title": "Як зі мною зв’язатися",
+      "c_address": "Адреса",
+      "c_phone": "Телефон",
+      "foot_f_eyebrow": "Заявка",
+      "foot_f_title": "Записатися на процедуру",
+      "f_name": "Ім’я",
+      "f_name_ph": "Ваше ім’я",
+      "f_phone": "Телефон",
+      "f_phone_ph": "+49 ...",
+      "f_service": "Процедура",
+      "f_submit": "Надіслати заявку",
+      "f_sending": "Надсилаємо …",
+      "f_error": "Не вдалося надіслати. Спробуйте ще раз або зателефонуйте напряму.",
+      "foot_rights": "© 2026 Olga Skrypnyk Beauty Studio · Вії та брови · Усі права захищено.",
+      "m_eyebrow": "Заявка на запис",
+      "m_title": "Записатися",
+      "m_sub": "Я особисто зв’яжуся з вами, щоб підтвердити бажаний час.",
+      "m_submit": "Надіслати заявку",
+      "m_ok_title": "Дякую!",
+      "m_ok_sub": "Вашу заявку отримано. Я зв’яжуся з вами найближчим часом.",
+      "m_ok_btn": "Закрити",
+      "lb_hint": "Торкніться, щоб збільшити · тягніть, щоб рухати"
+    }
+  },
+  "advantages": [
+    {
+      "num": "7+",
+      "label": {
+        "de": "Jahre Erfahrung mit Wimpern & Brauen",
+        "ua": "років досвіду з віями та бровами"
+      }
+    },
+    {
+      "num": "2000+",
+      "label": {
+        "de": "zufriedene Kundinnen",
+        "ua": "задоволених клієнток"
+      }
+    },
+    {
+      "num": "100%",
+      "label": {
+        "de": "Hygiene & hochwertige Materialien",
+        "ua": "гігієна та якісні матеріали"
+      }
+    },
+    {
+      "num": "15+",
+      "label": {
+        "de": "Zertifikate & Fortbildungen",
+        "ua": "сертифікатів і курсів підвищення"
+      }
+    }
+  ],
+  "services": [
+    {
+      "id": "klassik",
+      "img": "assets/1.jpeg",
+      "name": {
+        "de": "Klassik 1:1",
+        "ua": "Класика 1:1"
+      },
+      "price": "€ 60",
+      "dur": {
+        "de": "1,5 Std.",
+        "ua": "1,5 год"
+      },
+      "desc": {
+        "de": "Neuanlage. Für einen natürlichen, eleganten Look wird auf jede Naturwimper eine einzelne Wimper appliziert — mehr Länge, Definition und ein ausdrucksstarker Blick, ganz ohne künstlich zu wirken.",
+        "ua": "Нове нарощування. Для природного, елегантного вигляду на кожну натуральну вію кріпиться одна штучна — більше довжини, виразності й доглянутий погляд, зовсім без штучності."
+      }
+    },
+    {
+      "id": "light",
+      "img": "assets/8.jpg",
+      "name": {
+        "de": "Light Volume 2–3D",
+        "ua": "Light Volume 2–3D"
+      },
+      "price": "€ 70",
+      "dur": {
+        "de": "2 Std.",
+        "ua": "2 год"
+      },
+      "desc": {
+        "de": "Neuanlage. Auf jede Naturwimper werden 2–3 ultrafeine Wimpern appliziert — ein weicher, luftiger Effekt mit mehr Fülle und Ausdruck, ohne die Naturwimpern zu beschweren.",
+        "ua": "Нове нарощування. На кожну натуральну вію кріпиться 2–3 ультратонкі — м’який, повітряний ефект із більшим об’ємом, не обтяжуючи власні вії."
+      }
+    },
+    {
+      "id": "soft",
+      "img": "assets/5.jpeg",
+      "name": {
+        "de": "Soft Volume 4–5D",
+        "ua": "Soft Volume 4–5D"
+      },
+      "price": "€ 80",
+      "dur": {
+        "de": "2 Std.",
+        "ua": "2 год"
+      },
+      "desc": {
+        "de": "Neuanlage. Für einen intensiveren, dennoch eleganten Look werden 4–5 feine Wimpern pro Naturwimper appliziert — ideal für mehr Volumen, Dichte und einen ausdrucksstarken Augenaufschlag.",
+        "ua": "Нове нарощування. Для інтенсивнішого, але елегантного вигляду — 4–5 тонких вій на кожну натуральну. Ідеально для більшого об’єму, густоти й виразного погляду."
+      }
+    },
+    {
+      "id": "mega",
+      "img": "assets/2.jpg",
+      "name": {
+        "de": "Mega Volume 6D+",
+        "ua": "Mega Volume 6D+"
+      },
+      "price": "€ 98",
+      "dur": {
+        "de": "2 Std.",
+        "ua": "2 год"
+      },
+      "desc": {
+        "de": "Neuanlage. Für maximale Fülle und einen glamourösen Effekt werden mehrere ultrafeine Wimpern zu einem Fächer geformt — perfekt für ein besonders dichtes, intensives Volumen.",
+        "ua": "Нове нарощування. Для максимальної густоти й гламурного ефекту кілька ультратонких вій формують у пучок — ідеально для дуже насиченого, інтенсивного об’єму."
+      }
+    },
+    {
+      "id": "wet",
+      "img": "assets/3.jpg",
+      "name": {
+        "de": "Wet Look",
+        "ua": "Wet Look"
+      },
+      "price": "€ 95",
+      "dur": {
+        "de": "2 Std.",
+        "ua": "2 год"
+      },
+      "desc": {
+        "de": "Der Wet Look sorgt für einen modernen, definierten Augenaufschlag. Speziell geformte Fächer erzeugen den beliebten Mascara-Effekt mit feinen, geschlossenen Spitzen — elegant, stilvoll und dennoch leicht.",
+        "ua": "Wet Look створює сучасний, виразний погляд. Спеціально сформовані пучки дають улюблений ефект туші з тонкими, зімкненими кінчиками — елегантно, стильно й водночас легко."
+      }
+    },
+    {
+      "id": "lashlift",
+      "img": "assets/7.jpg",
+      "name": {
+        "de": "Lash Lifting",
+        "ua": "Ламінування вій"
+      },
+      "price": "€ 50",
+      "dur": {
+        "de": "1 Std.",
+        "ua": "1 год"
+      },
+      "desc": {
+        "de": "Die natürlichen Wimpern werden sanft angehoben und dauerhaft geschwungen — optisch längere, offene und gepflegte Wimpern, ganz ohne Extensions oder Mascara.",
+        "ua": "Натуральні вії делікатно піднімаються й надовго підкручуються — візуально довші, відкриті й доглянуті вії, зовсім без нарощування чи туші."
+      }
+    },
+    {
+      "id": "browlift",
+      "img": "assets/6.jpg",
+      "name": {
+        "de": "Brow Lifting",
+        "ua": "Ламінування брів"
+      },
+      "price": "€ 50",
+      "dur": {
+        "de": "",
+        "ua": ""
+      },
+      "desc": {
+        "de": "Inkl. Zupfen & Färben. Die Augenbrauen werden in Form gebracht und dauerhaft fixiert — für einen volleren, gepflegten und perfekt gestylten, natürlichen Look.",
+        "ua": "Включно з корекцією та фарбуванням. Брови формуються й надовго фіксуються — густіші, доглянуті та ідеально укладені, з природним виглядом."
+      }
+    },
+    {
+      "id": "browtint",
+      "img": "assets/9.jpeg",
+      "name": {
+        "de": "Augenbrauen färben",
+        "ua": "Фарбування брів"
+      },
+      "price": "€ 25",
+      "dur": {
+        "de": "",
+        "ua": ""
+      },
+      "desc": {
+        "de": "Professionelles Färben lässt die Augenbrauen voller und definierter wirken. Die Farbe wird individuell an Haarton und Hauttyp angepasst — für ein natürliches, harmonisches Ergebnis.",
+        "ua": "Професійне фарбування робить брови густішими й виразнішими. Колір індивідуально підбирається під тон волосся та шкіри — природний, гармонійний результат."
+      }
+    }
+  ],
+  "extras": [
+    {
+      "id": "zupfen",
+      "name": {
+        "de": "Augenbrauen zupfen",
+        "ua": "Корекція форми брів"
+      },
+      "price": "€ 10",
+      "desc": {
+        "de": "Präzises Formen der Augenbrauen für eine saubere, harmonische Kontur — individuell an Ihre Gesichtsform angepasst.",
+        "ua": "Точне формування брів для чистого, гармонійного контуру — індивідуально під форму обличчя."
+      }
+    },
+    {
+      "id": "browcorr",
+      "name": {
+        "de": "Augenbrauenkorrektur inkl. Färben",
+        "ua": "Корекція брів із фарбуванням"
+      },
+      "price": "€ 30",
+      "desc": {
+        "de": "Formkorrektur und Färben der Augenbrauen für mehr Ausdruck und ein perfekt definiertes Ergebnis.",
+        "ua": "Корекція форми та фарбування брів для більшої виразності й ідеально окресленого результату."
+      }
+    },
+    {
+      "id": "lashtint",
+      "name": {
+        "de": "Wimpern färben",
+        "ua": "Фарбування вій"
+      },
+      "price": "€ 10",
+      "desc": {
+        "de": "Intensive Wimpernfarbe für einen ausdrucksstarken Blick — ganz ohne Mascara.",
+        "ua": "Насичене фарбування вій для виразного погляду — зовсім без туші."
+      }
+    },
+    {
+      "id": "curls",
+      "name": {
+        "de": "Spezial-Curls (M, L oder LC)",
+        "ua": "Спеціальні вигини (M, L або LC)"
+      },
+      "price": {
+        "de": "+ € 10",
+        "ua": "+ € 10"
+      },
+      "desc": {
+        "de": "Verleihen den Wimpern einen besonders eleganten Schwung und einen einzigartigen Look. Aufpreis zum regulären Preis der Wimpernverlängerung.",
+        "ua": "Надають віям особливо елегантного вигину й унікального вигляду. Доплата до звичайної ціни нарощування."
+      }
+    },
+    {
+      "id": "fill1",
+      "name": {
+        "de": "Auffüllen Mega Volumen nach 1 Woche",
+        "ua": "Корекція Mega Volume через 1 тиждень"
+      },
+      "price": "€ 30",
+      "desc": {
+        "de": "Zur Auffrischung der Wimpernverlängerung innerhalb einer Woche — für ein dauerhaft gepflegtes, volles Ergebnis.",
+        "ua": "Оновлення нарощування протягом тижня — для стабільно доглянутого, густого результату."
+      }
+    },
+    {
+      "id": "fill2",
+      "name": {
+        "de": "Auffüllen Mega Volumen nach 2 Wochen",
+        "ua": "Корекція Mega Volume через 2 тижні"
+      },
+      "price": "€ 55",
+      "desc": {
+        "de": "Auffüllen der herausgewachsenen Wimpern nach zwei Wochen, um Volumen und Form zu erhalten.",
+        "ua": "Заповнення відрослих вій через два тижні, щоб зберегти об’єм і форму."
+      }
+    },
+    {
+      "id": "fill3",
+      "name": {
+        "de": "Auffüllen Mega Volumen nach 3 Wochen",
+        "ua": "Корекція Mega Volume через 3 тижні"
+      },
+      "price": "€ 65",
+      "desc": {
+        "de": "Professionelles Auffüllen nach drei Wochen für einen gleichmäßigen, gepflegten und langanhaltenden Look.",
+        "ua": "Професійна корекція через три тижні для рівномірного, доглянутого й стійкого вигляду."
+      }
+    }
+  ],
+  "reviews": [
+    {
+      "name": "Lena M.",
+      "city": "Berlin",
+      "text": {
+        "de": "Ich bin absolut begeistert von meinem Volume-Set! Die Wimpern sehen unglaublich natürlich und voll aus — meine Freundinnen fragen ständig, ob sie echt sind.",
+        "ua": "Я в захваті від свого Volume-набору! Вії виглядають неймовірно природно й густо — подруги постійно питають, чи вони справжні."
+      }
+    },
+    {
+      "name": "Sophie K.",
+      "city": "Potsdam",
+      "text": {
+        "de": "Sehr saubere, präzise Arbeit und alles absolut hygienisch. Die Beratung war ehrlich und ich habe mich vom ersten Moment an wohlgefühlt.",
+        "ua": "Дуже акуратна, точна робота, усе абсолютно гігієнічно. Консультація чесна, я почувалася комфортно з першої хвилини."
+      }
+    },
+    {
+      "name": "Marie L.",
+      "city": "Berlin",
+      "text": {
+        "de": "Endlich ein wacher Blick ganz ohne Mascara! Das Wimpernlifting hält perfekt und sieht so natürlich aus. Ich komme immer wieder.",
+        "ua": "Нарешті свіжий погляд зовсім без туші! Ламінування вій тримається ідеально й виглядає так природно. Повертаюся знову і знову."
+      }
+    },
+    {
+      "name": "Anna B.",
+      "city": "Hamburg",
+      "text": {
+        "de": "Ich hatte etwas Angst, aber die Behandlung war total entspannend — ich bin fast eingeschlafen. Das Ergebnis hält seit Wochen top!",
+        "ua": "Трохи хвилювалася, але процедура була дуже розслабляючою — я мало не заснула. Результат уже тижні тримається чудово!"
+      }
+    },
+    {
+      "name": "Julia R.",
+      "city": "Berlin",
+      "text": {
+        "de": "Mega Volume war genau mein Look — intensiv, aber trotzdem elegant. Olga hat die Form perfekt an meine Augen angepasst.",
+        "ua": "Mega Volume — саме мій образ: інтенсивно, але елегантно. Ольга ідеально підібрала форму під мої очі."
+      }
+    },
+    {
+      "name": "Nina S.",
+      "city": "Leipzig",
+      "text": {
+        "de": "Vom ersten Gespräch bis zur Pflegeberatung — alles top organisiert. Man merkt, dass hier jemand mit Leidenschaft und Können arbeitet.",
+        "ua": "Від першої розмови до порад з догляду — усе на вищому рівні. Видно, що людина працює з любов’ю та майстерністю."
+      }
+    },
+    {
+      "name": "Klara W.",
+      "city": "Berlin",
+      "text": {
+        "de": "Das Browlifting hat meine Augenbrauen komplett verwandelt — voller, gepflegter und perfekt in Form. Ich bin so dankbar!",
+        "ua": "Ламінування брів повністю перетворило мої брови — густіші, доглянуті та ідеальної форми. Я дуже вдячна!"
+      }
+    },
+    {
+      "name": "Eva T.",
+      "city": "München",
+      "text": {
+        "de": "Wunderschönes Studio, herzliche Atmosphäre und Wimpern, die mich jeden Morgen glücklich machen. Absolut empfehlenswert!",
+        "ua": "Чудова студія, тепла атмосфера й вії, які щоранку мене тішать. Дуже рекомендую!"
+      }
+    }
+  ],
+  "faq": [
+    {
+      "q": {
+        "de": "Wie lange hält eine Wimpernverlängerung?",
+        "ua": "Скільки тримається нарощування вій?"
+      },
+      "a": {
+        "de": "In der Regel 4–6 Wochen, abhängig vom natürlichen Wachstumszyklus Ihrer Wimpern und der Pflege. Mit regelmäßigem Auffüllen bleibt der Look dauerhaft voll.",
+        "ua": "Зазвичай 4–6 тижнів — залежно від природного циклу росту ваших вій і догляду. З регулярною корекцією образ лишається густим постійно."
+      }
+    },
+    {
+      "q": {
+        "de": "Tut die Behandlung weh?",
+        "ua": "Чи боляче робити процедуру?"
+      },
+      "a": {
+        "de": "Nein, die Behandlung ist völlig schmerzfrei. Sie liegen entspannt mit geschlossenen Augen — viele Kundinnen schlafen dabei sogar ein.",
+        "ua": "Ні, процедура абсолютно безболісна. Ви лежите розслаблено із заплющеними очима — багато клієнток навіть засинають."
+      }
+    },
+    {
+      "q": {
+        "de": "Wie oft muss ich auffüllen lassen?",
+        "ua": "Як часто потрібна корекція?"
+      },
+      "a": {
+        "de": "Für einen konstant vollen Look empfehle ich ein Auffüllen alle 2–3 Wochen. So bleiben Ihre Wimpern gleichmäßig und gepflegt.",
+        "ua": "Для стабільно густого вигляду раджу корекцію кожні 2–3 тижні. Так вії лишаються рівномірними й доглянутими."
+      }
+    },
+    {
+      "q": {
+        "de": "Wie pflege ich meine Wimpern richtig?",
+        "ua": "Як правильно доглядати за віями?"
+      },
+      "a": {
+        "de": "Nicht reiben, ölfreie Produkte verwenden und die Wimpern sanft reinigen. Alle Pflegetipps bespreche ich individuell nach Ihrem Termin.",
+        "ua": "Не терти, використовувати засоби без олій і делікатно очищувати вії. Усі поради з догляду я даю індивідуально після процедури."
+      }
+    },
+    {
+      "q": {
+        "de": "Wie lange dauert ein Termin?",
+        "ua": "Скільки триває сеанс?"
+      },
+      "a": {
+        "de": "Eine Neuanlage dauert je nach Technik ca. 1,5–2,5 Stunden, ein Auffüllen etwa 1 Stunde. Nehmen Sie sich diese Zeit ganz für sich.",
+        "ua": "Перше нарощування триває приблизно 1,5–2,5 години залежно від техніки, корекція — близько 1 години. Подаруйте цей час собі."
+      }
+    }
+  ],
+  "contact": {
+    "address": "Heinrich-Schütz-Straße 9, 06110 Halle (Saale)",
+    "phone": "+49 1556 176 6763",
+    "phoneHref": "+4915561766763",
+    "whatsapp": "+49 1556 176 6763",
+    "whatsappHref": "4915561766763",
+    "instagram": "@olga_skrypnyk_beauty_lashes",
+    "instagramUrl": "https://www.instagram.com/olga_skrypnyk_beauty_lashes",
+    "telegram": "@olga_skrypnyk_beauty_lashes",
+    "telegramUrl": "https://t.me/olga_skrypnyk_beauty_lashes"
+  },
+  "media": {
+    "logo": "assets/logo.png",
+    "heroBefore": "assets/88.png",
+    "heroAfter": "assets/99.png",
+    "aboutPhoto": "assets/111.png"
+  }
+}

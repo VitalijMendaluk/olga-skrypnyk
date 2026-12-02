@@ -479,12 +479,7 @@
     <span class="eyebrow" data-i18n="adv_eyebrow">Warum ich</span>
     <h2 class="sec-title" data-i18n="adv_title">Meine Vorteile in Zahlen</h2>
     <p class="sec-lead" data-i18n="adv_lead">Erfahrung, die man sieht — und Vertrauen, das man spürt.</p>
-    <div class="adv-grid">
-      <div class="adv-card"><div class="adv-num">7<span>+</span></div><div class="adv-label" data-i18n="adv1">Jahre Erfahrung mit Wimpern &amp; Brauen</div></div>
-      <div class="adv-card"><div class="adv-num">2000<span>+</span></div><div class="adv-label" data-i18n="adv2">zufriedene Kundinnen</div></div>
-      <div class="adv-card"><div class="adv-num">100<span>%</span></div><div class="adv-label" data-i18n="adv3">sterile Einweg­materialien &amp; Hygiene</div></div>
-      <div class="adv-card"><div class="adv-num">15<span>+</span></div><div class="adv-label" data-i18n="adv4">Zertifikate &amp; Fortbildungen</div></div>
-    </div>
+    <div class="adv-grid" id="advGrid"></div>
   </div>
 </section>
 
@@ -535,28 +530,7 @@
     <div class="foot-contacts">
       <span class="eyebrow" data-i18n="foot_c_eyebrow">Kontakt</span>
       <h3 data-i18n="foot_c_title">So erreichen Sie mich</h3>
-      <div style="margin-top:20px">
-        <div class="contact-row">
-          <div class="ci"><svg viewBox="0 0 24 24"><path d="M12 21s-7-6-7-11a7 7 0 0114 0c0 5-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg></div>
-          <div><b data-i18n="c_address">Adresse</b><span>Heinrich-Schütz-Straße 9, 06110 Halle (Saale)</span></div>
-        </div>
-        <a class="contact-row" href="tel:+4915561766763">
-          <div class="ci"><svg viewBox="0 0 24 24"><path d="M5 4h4l2 5-3 2a12 12 0 005 5l2-3 5 2v4a2 2 0 01-2 2A16 16 0 013 6a2 2 0 012-2z"/></svg></div>
-          <div><b data-i18n="c_phone">Telefon</b><span>+49 1556 176 6763</span></div>
-        </a>
-        <a class="contact-row" href="https://wa.me/4915561766763" target="_blank" rel="noopener">
-          <div class="ci"><svg class="fill" viewBox="0 0 24 24"><path d="M12 2a10 10 0 00-8.5 15.2L2 22l4.9-1.4A10 10 0 1012 2zm0 18a8 8 0 01-4-1.1l-.3-.2-2.9.8.8-2.8-.2-.3A8 8 0 1112 20zm4.4-5.6c-.2-.1-1.4-.7-1.6-.8s-.4-.1-.5.1-.6.8-.7 1-.3.2-.5.1a6.5 6.5 0 01-1.9-1.2 7 7 0 01-1.3-1.6c-.1-.2 0-.4.1-.5l.4-.4.2-.4a.5.5 0 000-.4l-.7-1.7c-.2-.5-.4-.4-.5-.4h-.5a.9.9 0 00-.7.3 2.8 2.8 0 00-.9 2.1 4.9 4.9 0 001 2.6 11 11 0 004.3 3.8c1.6.7 1.6.5 1.9.4a2.5 2.5 0 001.6-1.1 2 2 0 00.1-1.1c0-.1-.2-.2-.4-.3z"/></svg></div>
-          <div><b>WhatsApp</b><span>+49 1556 176 6763</span></div>
-        </a>
-        <a class="contact-row" href="https://www.instagram.com/olga_skrypnyk_beauty_lashes" target="_blank" rel="noopener">
-          <div class="ci"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17" cy="7" r="1" class="fill"/></svg></div>
-          <div><b>Instagram</b><span>@olga_skrypnyk_beauty_lashes</span></div>
-        </a>
-        <a class="contact-row" href="https://t.me/olga_skrypnyk_beauty_lashes" target="_blank" rel="noopener">
-          <div class="ci"><svg viewBox="0 0 24 24"><path d="M21 4L3 11l5 2 2 6 3-4 5 4z"/></svg></div>
-          <div><b>Telegram</b><span>@olga_skrypnyk_beauty_lashes</span></div>
-        </a>
-      </div>
+      <div style="margin-top:20px" id="contactList"></div>
     </div>
 
     <div class="foot-form">
@@ -632,7 +606,7 @@
 
 <script>
 /* ============ DATA ============ */
-const SERVICES = [
+let SERVICES = [
   {id:'klassik', img:'assets/1.jpeg', name:{de:'Klassik 1:1', ua:'Класика 1:1'}, price:'€ 60', dur:{de:'1,5 Std.', ua:'1,5 год'},
    desc:{de:'Neuanlage. Für einen natürlichen, eleganten Look wird auf jede Naturwimper eine einzelne Wimper appliziert — mehr Länge, Definition und ein ausdrucksstarker Blick, ganz ohne künstlich zu wirken.', ua:'Нове нарощування. Для природного, елегантного вигляду на кожну натуральну вію кріпиться одна штучна — більше довжини, виразності й доглянутий погляд, зовсім без штучності.'}},
   {id:'light', img:'assets/8.jpg', name:{de:'Light Volume 2–3D', ua:'Light Volume 2–3D'}, price:'€ 70', dur:{de:'2 Std.', ua:'2 год'},
@@ -650,7 +624,7 @@ const SERVICES = [
   {id:'browtint', img:'assets/9.jpeg', name:{de:'Augenbrauen färben', ua:'Фарбування брів'}, price:'€ 25', dur:{de:'', ua:''},
    desc:{de:'Professionelles Färben lässt die Augenbrauen voller und definierter wirken. Die Farbe wird individuell an Haarton und Hauttyp angepasst — für ein natürliches, harmonisches Ergebnis.', ua:'Професійне фарбування робить брови густішими й виразнішими. Колір індивідуально підбирається під тон волосся та шкіри — природний, гармонійний результат.'}}
 ];
-const EXTRAS = [
+let EXTRAS = [
   {id:'zupfen', name:{de:'Augenbrauen zupfen', ua:'Корекція форми брів'}, price:'€ 10',
    desc:{de:'Präzises Formen der Augenbrauen für eine saubere, harmonische Kontur — individuell an Ihre Gesichtsform angepasst.', ua:'Точне формування брів для чистого, гармонійного контуру — індивідуально під форму обличчя.'}},
   {id:'browcorr', name:{de:'Augenbrauenkorrektur inkl. Färben', ua:'Корекція брів із фарбуванням'}, price:'€ 30',
@@ -667,7 +641,7 @@ const EXTRAS = [
    desc:{de:'Professionelles Auffüllen nach drei Wochen für einen gleichmäßigen, gepflegten und langanhaltenden Look.', ua:'Професійна корекція через три тижні для рівномірного, доглянутого й стійкого вигляду.'}}
 ];
 
-const REVIEWS = [
+let REVIEWS = [
   {n:'Lena M.',  c:'Berlin',     t:{de:'Ich bin absolut begeistert von meinem Volume-Set! Die Wimpern sehen unglaublich natürlich und voll aus — meine Freundinnen fragen ständig, ob sie echt sind.', ua:'Я в захваті від свого Volume-набору! Вії виглядають неймовірно природно й густо — подруги постійно питають, чи вони справжні.'}},
   {n:'Sophie K.',c:'Potsdam',    t:{de:'Sehr saubere, präzise Arbeit und alles absolut hygienisch. Die Beratung war ehrlich und ich habe mich vom ersten Moment an wohlgefühlt.', ua:'Дуже акуратна, точна робота, усе абсолютно гігієнічно. Консультація чесна, я почувалася комфортно з першої хвилини.'}},
   {n:'Marie L.', c:'Berlin',     t:{de:'Endlich ein wacher Blick ganz ohne Mascara! Das Wimpernlifting hält perfekt und sieht so natürlich aus. Ich komme immer wieder.', ua:'Нарешті свіжий погляд зовсім без туші! Ламінування вій тримається ідеально й виглядає так природно. Повертаюся знову і знову.'}},
@@ -678,7 +652,7 @@ const REVIEWS = [
   {n:'Eva T.',   c:'München',    t:{de:'Wunderschönes Studio, herzliche Atmosphäre und Wimpern, die mich jeden Morgen glücklich machen. Absolut empfehlenswert!', ua:'Чудова студія, тепла атмосфера й вії, які щоранку мене тішать. Дуже рекомендую!'}}
 ];
 
-const FAQ = [
+let FAQ = [
   {q:{de:'Wie lange hält eine Wimpernverlängerung?', ua:'Скільки тримається нарощування вій?'},
    a:{de:'In der Regel 4–6 Wochen, abhängig vom natürlichen Wachstumszyklus Ihrer Wimpern und der Pflege. Mit regelmäßigem Auffüllen bleibt der Look dauerhaft voll.', ua:'Зазвичай 4–6 тижнів — залежно від природного циклу росту ваших вій і догляду. З регулярною корекцією образ лишається густим постійно.'}},
   {q:{de:'Tut die Behandlung weh?', ua:'Чи боляче робити процедуру?'},
@@ -692,7 +666,7 @@ const FAQ = [
 ];
 
 /* ============ I18N ============ */
-const I18N = {
+let I18N = {
   de:{
     nav_about:'Über mich',nav_adv:'Vorteile',nav_price:'Preise',nav_rev:'Bewertungen',nav_faq:'FAQ',nav_contact:'Kontakt',
     usp_eyebrow:'Wimpern & Augenbrauen · Studio',
@@ -765,6 +739,75 @@ const I18N = {
 
 let LANG = 'de';
 const txt = v => typeof v === 'object' ? (v[LANG] || v.de) : v;
+const esc = s => String(s==null?'':s);
+
+/* ===== editable blocks that were static HTML (defaults = current site) ===== */
+let advantages = [
+  {num:'7+',   label:{de:I18N.de.adv1, ua:I18N.ua.adv1}},
+  {num:'2000+',label:{de:I18N.de.adv2, ua:I18N.ua.adv2}},
+  {num:'100%', label:{de:I18N.de.adv3, ua:I18N.ua.adv3}},
+  {num:'15+',  label:{de:I18N.de.adv4, ua:I18N.ua.adv4}}
+];
+let contact = {
+  address:'Heinrich-Schütz-Straße 9, 06110 Halle (Saale)',
+  phone:'+49 1556 176 6763', phoneHref:'+4915561766763',
+  whatsapp:'+49 1556 176 6763', whatsappHref:'4915561766763',
+  instagram:'@olga_skrypnyk_beauty_lashes', instagramUrl:'https://www.instagram.com/olga_skrypnyk_beauty_lashes',
+  telegram:'@olga_skrypnyk_beauty_lashes', telegramUrl:'https://t.me/olga_skrypnyk_beauty_lashes'
+};
+let media = { logo:'assets/logo.png', heroBefore:'assets/88.png', heroAfter:'assets/99.png', aboutPhoto:'assets/111.png' };
+
+/* ===== load content from the admin (Vercel), fall back to static defaults ===== */
+async function loadContent(){
+  let data=null;
+  try{ const r=await fetch('/api/content',{cache:'no-store'}); if(r.ok) data=await r.json(); }catch(_){}
+  if(!data){ try{ const r=await fetch('data/content.default.json',{cache:'no-store'}); if(r.ok) data=await r.json(); }catch(_){} }
+  if(data && typeof data==='object'){
+    if(data.texts && data.texts.de && data.texts.ua) I18N = data.texts;
+    if(Array.isArray(data.services) && data.services.length) SERVICES = data.services;
+    if(Array.isArray(data.extras)) EXTRAS = data.extras;
+    if(Array.isArray(data.reviews) && data.reviews.length) REVIEWS = data.reviews;
+    if(Array.isArray(data.faq) && data.faq.length) FAQ = data.faq;
+    if(Array.isArray(data.advantages) && data.advantages.length) advantages = data.advantages;
+    if(data.contact && typeof data.contact==='object') contact = data.contact;
+    if(data.media && typeof data.media==='object') media = Object.assign({}, media, data.media);
+  }
+}
+
+/* ===== renderers for the (now editable) static blocks ===== */
+function renderAdvantages(){
+  const box=document.getElementById('advGrid'); if(!box) return;
+  box.innerHTML = (advantages||[]).map(a=>`
+    <div class="adv-card"><div class="adv-num">${esc(a.num)}</div><div class="adv-label">${esc(txt(a.label))}</div></div>`).join('');
+}
+const CIC = {
+  address:'<svg viewBox="0 0 24 24"><path d="M12 21s-7-6-7-11a7 7 0 0114 0c0 5-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>',
+  phone:'<svg viewBox="0 0 24 24"><path d="M5 4h4l2 5-3 2a12 12 0 005 5l2-3 5 2v4a2 2 0 01-2 2A16 16 0 013 6a2 2 0 012-2z"/></svg>',
+  whatsapp:'<svg class="fill" viewBox="0 0 24 24"><path d="M12 2a10 10 0 00-8.5 15.2L2 22l4.9-1.4A10 10 0 1012 2zm0 18a8 8 0 01-4-1.1l-.3-.2-2.9.8.8-2.8-.2-.3A8 8 0 1112 20zm4.4-5.6c-.2-.1-1.4-.7-1.6-.8s-.4-.1-.5.1-.6.8-.7 1-.3.2-.5.1a6.5 6.5 0 01-1.9-1.2 7 7 0 01-1.3-1.6c-.1-.2 0-.4.1-.5l.4-.4.2-.4a.5.5 0 000-.4l-.7-1.7c-.2-.5-.4-.4-.5-.4h-.5a.9.9 0 00-.7.3 2.8 2.8 0 00-.9 2.1 4.9 4.9 0 001 2.6 11 11 0 004.3 3.8c1.6.7 1.6.5 1.9.4a2.5 2.5 0 001.6-1.1 2 2 0 00.1-1.1c0-.1-.2-.2-.4-.3z"/></svg>',
+  instagram:'<svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17" cy="7" r="1" class="fill"/></svg>',
+  telegram:'<svg viewBox="0 0 24 24"><path d="M21 4L3 11l5 2 2 6 3-4 5 4z"/></svg>'
+};
+function cRow(icon,label,value,href){
+  const inner=`<div class="ci">${icon}</div><div><b>${esc(label)}</b><span>${esc(value)}</span></div>`;
+  return href?`<a class="contact-row" href="${esc(href)}" target="_blank" rel="noopener">${inner}</a>`
+             :`<div class="contact-row">${inner}</div>`;
+}
+function renderContacts(){
+  const box=document.getElementById('contactList'); if(!box) return; const c=contact||{}; let h='';
+  if(c.address)   h+=cRow(CIC.address, I18N[LANG].c_address, c.address, '');
+  if(c.phone)     h+=cRow(CIC.phone,   I18N[LANG].c_phone,   c.phone,   c.phoneHref?('tel:'+c.phoneHref):'');
+  if(c.whatsapp)  h+=cRow(CIC.whatsapp,'WhatsApp',           c.whatsapp,c.whatsappHref?('https://wa.me/'+c.whatsappHref):'');
+  if(c.instagram) h+=cRow(CIC.instagram,'Instagram',         c.instagram,c.instagramUrl||'');
+  if(c.telegram)  h+=cRow(CIC.telegram,'Telegram',           c.telegram, c.telegramUrl||'');
+  box.innerHTML=h;
+}
+function applyMedia(){
+  const m=media||{};
+  const logo=document.querySelector('.logo-img'); if(logo&&m.logo) logo.src=m.logo;
+  const bb=document.querySelector('.ba-before'); if(bb&&m.heroBefore) bb.src=m.heroBefore;
+  const ba_=document.querySelector('.ba-after'); if(ba_&&m.heroAfter) ba_.src=m.heroAfter;
+  const ap=document.querySelector('.about .photo-ph img'); if(ap&&m.aboutPhoto) ap.src=m.aboutPhoto;
+}
 
 /* ============ BUILD DYNAMIC CONTENT ============ */
 function renderPricing(){
@@ -801,10 +844,10 @@ function buildReviews(){
   const cards = REVIEWS.map(r=>`
     <div class="rev-card">
       <div class="rev-stars">★★★★★</div>
-      <p class="rev-text">„${txt(r.t)}"</p>
+      <p class="rev-text">„${esc(txt(r.text))}"</p>
       <div class="rev-author">
-        <div class="rev-ava">${r.n[0]}</div>
-        <div class="rev-meta"><b>${r.n}</b><span>${r.c}</span></div>
+        <div class="rev-ava">${esc((r.name||'?').trim()[0]||'?')}</div>
+        <div class="rev-meta"><b>${esc(r.name)}</b><span>${esc(r.city)}</span></div>
       </div>
     </div>`).join('');
   document.getElementById('revTrack').innerHTML = cards + cards; // duplicate for seamless loop
@@ -837,7 +880,7 @@ function applyLang(){
   document.querySelectorAll('[data-i18n-ph]').forEach(el=>{
     const k = el.getAttribute('data-i18n-ph'); if(I18N[LANG][k]!==undefined) el.placeholder = I18N[LANG][k];
   });
-  renderPricing(); renderExtras(); buildReviews(); buildFaq(); buildServiceSelects();
+  renderAdvantages(); renderPricing(); renderExtras(); buildReviews(); buildFaq(); buildServiceSelects(); renderContacts(); applyMedia();
 }
 
 /* ============ MODAL & FORMS ============ */
@@ -1031,10 +1074,14 @@ function initLightbox(){
 }
 
 /* ============ INIT ============ */
-applyLang();
-initReveal();
-initBeforeAfter();
-initLightbox();
+async function boot(){
+  await loadContent();     // pull latest content from the admin (or static fallback)
+  applyLang();             // render everything
+  initReveal();
+  initBeforeAfter();
+  initLightbox();
+}
+boot();
 </script>
 </body>
 </html>

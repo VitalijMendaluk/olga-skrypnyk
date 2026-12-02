@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="uk" translate="no">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex,nofollow">
+<title>Редактор сайту · Olga Skrypnyk</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{--cream:#F7F0E6;--sand:#EFE3D3;--beige:#E6D4BE;--taupe:#CDB89C;--gold:#B08D57;--gold-dark:#97744A;--ink:#322A22;--muted:#7C6C59;--white:#FFFDF9;--line:#E2D2BC;--danger:#c0584f}
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{font-family:'Jost',sans-serif;background:var(--cream);color:var(--ink);line-height:1.5;font-weight:300}
+  h1,h2,h3{font-family:'Cormorant Garamond',serif}
+  a{color:var(--gold-dark)}
+  .wrap{max-width:980px;margin:0 auto;padding:24px}
+  .login-wrap{min-height:100vh;display:flex;align-items:center;justify-content:center;padding:24px}
+  .login-card{background:var(--white);border:1px solid var(--line);border-radius:20px;padding:40px 34px;max-width:380px;width:100%;box-shadow:0 20px 50px -24px rgba(120,90,55,.45)}
+  .login-card h1{font-size:1.9rem;margin-bottom:4px;text-align:center}
+  .login-card p{color:var(--muted);text-align:center;margin-bottom:24px;font-size:.92rem}
+  label.lbl{display:block;font-size:.78rem;letter-spacing:.4px;color:var(--muted);margin-bottom:5px;text-transform:uppercase;font-weight:500}
+  input[type=text],input[type=password],input[type=tel],input[type=url],textarea,select{
+    width:100%;padding:11px 13px;border:1px solid var(--line);border-radius:10px;background:var(--cream);
+    font-family:'Jost';font-size:.95rem;color:var(--ink);outline:none;transition:.2s}
+  textarea{min-height:74px;resize:vertical;line-height:1.45}
+  input:focus,textarea:focus,select:focus{border-color:var(--gold);background:#fff}
+  .field{margin-bottom:14px}
+  .bi{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+  .bi .tag{font-size:.66rem;color:var(--gold-dark);text-transform:uppercase;letter-spacing:1px;font-weight:600;margin-bottom:3px;display:block}
+  .btn{display:inline-flex;align-items:center;gap:8px;justify-content:center;border:none;cursor:pointer;font-family:'Jost';font-weight:500;font-size:.9rem;padding:11px 22px;border-radius:50px;background:linear-gradient(135deg,var(--gold),var(--gold-dark));color:#fff;transition:.25s}
+  .btn:hover{transform:translateY(-1px);box-shadow:0 10px 20px -10px rgba(151,116,74,.7)}
+  .btn[disabled]{opacity:.6;cursor:default;transform:none;box-shadow:none}
+  .btn-sm{padding:7px 14px;font-size:.8rem}
+  .btn-ghost{background:transparent;color:var(--gold-dark);border:1px solid var(--taupe)}
+  .btn-ghost:hover{background:var(--beige);box-shadow:none}
+  .btn-danger{background:transparent;color:var(--danger);border:1px solid #e2b5af}
+  .btn-danger:hover{background:#f7ebe9;box-shadow:none}
+  .err{color:var(--danger);font-size:.85rem;margin-top:10px;min-height:18px;text-align:center}
+  .topbar{position:sticky;top:0;z-index:20;background:rgba(247,240,230,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);display:flex;align-items:center;gap:14px;padding:12px 24px;flex-wrap:wrap}
+  .topbar h1{font-size:1.3rem;margin-right:auto}
+  .save-state{font-size:.82rem;color:var(--muted)}
+  details.sec{background:var(--white);border:1px solid var(--line);border-radius:16px;margin-bottom:16px;overflow:hidden}
+  details.sec>summary{list-style:none;cursor:pointer;padding:18px 22px;font-family:'Cormorant Garamond';font-size:1.4rem;font-weight:600;display:flex;align-items:center;justify-content:space-between;background:var(--white)}
+  details.sec>summary::-webkit-details-marker{display:none}
+  details.sec>summary::after{content:'▾';color:var(--gold);font-size:1rem;transition:.2s}
+  details.sec[open]>summary::after{transform:rotate(180deg)}
+  details.sec>summary:hover{background:#fbf6ee}
+  .sec-body{padding:8px 22px 24px;border-top:1px solid var(--line)}
+  .card{background:var(--cream);border:1px solid var(--line);border-radius:12px;padding:16px;margin-bottom:14px}
+  .card .card-head{display:flex;align-items:center;justify-content:space-between;margin-bottom:10px}
+  .card .card-head b{font-family:'Cormorant Garamond';font-size:1.15rem}
+  .grp-title{font-size:.8rem;text-transform:uppercase;letter-spacing:.5px;color:var(--gold-dark);font-weight:600;margin:18px 0 8px}
+  .row2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+  .imgf{display:flex;gap:14px;align-items:center;flex-wrap:wrap}
+  .imgf .preview{width:120px;height:84px;border-radius:10px;border:1px solid var(--line);background:var(--sand);background-size:cover;background-position:center;display:flex;align-items:center;justify-content:center;color:var(--muted);font-size:.72rem;text-align:center;overflow:hidden}
+  .imgf .preview.empty::after{content:'немає фото'}
+  .toast{position:fixed;bottom:24px;left:50%;transform:translateX(-50%) translateY(40px);background:var(--ink);color:#fff;padding:13px 24px;border-radius:50px;font-size:.9rem;opacity:0;transition:.35s;z-index:50;box-shadow:0 14px 30px -12px rgba(0,0,0,.5)}
+  .toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
+  .toast.err{background:var(--danger)}
+  .muted{color:var(--muted);font-size:.85rem}
+  .add-row{margin-top:6px}
+  @media(max-width:620px){.bi,.row2{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+
+<div class="login-wrap" id="loginView">
+  <form class="login-card" id="loginForm">
+    <h1>Редактор сайту</h1>
+    <p>Olga Skrypnyk · Beauty Studio</p>
+    <div class="field"><label class="lbl">Логін</label><input type="text" id="lgUser" autocomplete="username" required></div>
+    <div class="field"><label class="lbl">Пароль</label><input type="password" id="lgPass" autocomplete="current-password" required></div>
+    <button class="btn" style="width:100%" type="submit">Увійти</button>
+    <div class="err" id="lgErr"></div>
+  </form>
+</div>
+
+<div id="dashView" style="display:none">
+  <div class="topbar">
+    <h1>Редактор сайту</h1>
+    <span class="save-state" id="saveState"></span>
+    <a class="btn btn-ghost btn-sm" href="/" target="_blank">Відкрити сайт ↗</a>
+    <button class="btn btn-sm" id="saveBtn">Зберегти зміни</button>
+    <button class="btn btn-ghost btn-sm" id="logoutBtn">Вийти</button>
+    <span class="muted" style="width:100%">Заповнюйте обидва поля: <b>DE</b> — німецька (головна), <b>UA</b> — українська. Після змін тисніть «Зберегти зміни». Зміни зʼявляться на сайті за кілька секунд.</span>
+  </div>
+  <div class="wrap" id="app"></div>
+</div>
+
+<div class="toast" id="toast"></div>
+
+<script>
+const $ = (s,r=document)=>r.querySelector(s);
+let content = null, isDirty = false;
+
+/* ---------- auth ---------- */
+async function checkAuth(){ try{ const r=await fetch('/api/me'); return (await r.json()).auth; }catch(_){ return false; } }
+$('#loginForm').addEventListener('submit', async e=>{
+  e.preventDefault(); $('#lgErr').textContent='';
+  const r = await fetch('/api/login',{method:'POST',headers:{'Content-Type':'application/json'},
+    body:JSON.stringify({username:$('#lgUser').value,password:$('#lgPass').value})});
+  if(r.ok) start();
+  else { const j=await r.json().catch(()=>({})); $('#lgErr').textContent=j.error||'Помилка входу'; }
+});
+$('#logoutBtn').addEventListener('click', async ()=>{ await fetch('/api/logout',{method:'POST'}); location.reload(); });
+
+/* ---------- toast + dirty ---------- */
+let tt; function toast(m,err){ const t=$('#toast'); t.textContent=m; t.className='toast show'+(err?' err':''); clearTimeout(tt); tt=setTimeout(()=>t.className='toast',2800); }
+function dirty(){ isDirty=true; $('#saveState').textContent='● незбережені зміни'; }
+function clean(){ isDirty=false; $('#saveState').textContent='усе збережено'; }
+
+/* ---------- DOM helpers ---------- */
+function el(tag,attrs={},...kids){ const e=document.createElement(tag); for(const k in attrs){ if(k==='class')e.className=attrs[k]; else if(k==='html')e.innerHTML=attrs[k]; else e.setAttribute(k,attrs[k]); } kids.flat().forEach(k=>e.append(k)); return e; }
+function bindText(obj,key,multiline,ph){ const inp=multiline?el('textarea'):el('input',{type:'text'}); inp.value=obj[key]!=null?obj[key]:''; if(ph)inp.placeholder=ph; inp.addEventListener('input',()=>{obj[key]=inp.value;dirty();}); return inp; }
+function fieldText(label,obj,key,opts={}){ const f=el('div',{class:'field'}); f.append(el('label',{class:'lbl'},label)); f.append(bindText(obj,key,opts.multiline,opts.ph)); return f; }
+function fieldBi(label,obj,key,opts={}){
+  if(typeof obj[key]!=='object'||obj[key]===null) obj[key]={de:String(obj[key]||''),ua:String(obj[key]||'')};
+  const o=obj[key]; const f=el('div',{class:'field'}); f.append(el('label',{class:'lbl',html:label}));
+  const g=el('div',{class:'bi'});
+  const de=el('div'); de.append(el('span',{class:'tag'},'DE · німецька'),bindText(o,'de',opts.multiline));
+  const ua=el('div'); ua.append(el('span',{class:'tag'},'UA · українська'),bindText(o,'ua',opts.multiline));
+  g.append(de,ua); f.append(g); return f;
+}
+/* image downscale before upload */
+async function fileToDataUrl(file){
+  try{
+    const bm=await createImageBitmap(file); let {width:w,height:h}=bm;
+    const max=1600, s=Math.min(1,max/Math.max(w,h)); w=Math.round(w*s); h=Math.round(h*s);
+    const c=document.createElement('canvas'); c.width=w; c.height=h; c.getContext('2d').drawImage(bm,0,0,w,h);
+    const type=file.type==='image/png'?'image/png':'image/jpeg';
+    return c.toDataURL(type, type==='image/jpeg'?0.85:undefined);
+  }catch(_){ return await new Promise(r=>{const fr=new FileReader();fr.onload=()=>r(fr.result);fr.readAsDataURL(file);}); }
+}
+function fieldImage(label,obj,key){
+  const f=el('div',{class:'field'}); f.append(el('label',{class:'lbl'},label));
+  const box=el('div',{class:'imgf'});
+  const prev=el('div',{class:'preview'+(obj[key]?'':' empty')});
+  if(obj[key]) prev.style.backgroundImage=`url("${obj[key]}")`;
+  const file=el('input',{type:'file',accept:'image/*',style:'display:none'});
+  const up=el('button',{class:'btn btn-ghost btn-sm',type:'button'},'Завантажити фото');
+  up.addEventListener('click',()=>file.click());
+  const rm=el('button',{class:'btn btn-danger btn-sm',type:'button'},'Прибрати');
+  rm.addEventListener('click',()=>{obj[key]='';prev.style.backgroundImage='';prev.classList.add('empty');dirty();});
+  file.addEventListener('change',async ()=>{
+    const fl=file.files[0]; if(!fl)return; up.textContent='Завантаження…'; up.disabled=true;
+    try{
+      const dataUrl=await fileToDataUrl(fl);
+      const r=await fetch('/api/upload',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({dataUrl})});
+      const j=await r.json();
+      if(r.ok&&j.url){ obj[key]=j.url; prev.style.backgroundImage=`url("${j.url}")`; prev.classList.remove('empty'); dirty(); toast('Фото завантажено'); }
+      else toast(j.error||'Помилка завантаження',true);
+    }catch(e){ toast('Помилка завантаження',true); }
+    up.textContent='Завантажити фото'; up.disabled=false; file.value='';
+  });
+  box.append(prev,up,rm,file); f.append(box); return f;
+}
+function section(title,open){ const d=el('details',{class:'sec'}); if(open)d.setAttribute('open',''); d.append(el('summary',{},title)); const body=el('div',{class:'sec-body'}); d.append(body); return {d,body}; }
+/* single-value price helper: store as plain string */
+function priceStr(p){ return (p&&typeof p==='object')?(p.de||p.ua||''):(p||''); }
+
+/* ---------- texts schema ---------- */
+const TEXT_GROUPS=[
+  {title:'Меню (хедер)',keys:['nav_about','nav_adv','nav_price','nav_rev','nav_faq','nav_contact']},
+  {title:'Головний банер',keys:['usp_eyebrow','usp_title','usp_sub','usp_cta1','usp_cta2','usp_badge1','usp_badge2','usp_scroll','ba_before','ba_after','photo_hero']},
+  {title:'Про мене',keys:['hero_hi','hero_title','about_p1','about_p2','about_p3','hero_btn1','hero_btn2','photo_ph']},
+  {title:'Переваги — заголовки',keys:['adv_eyebrow','adv_title','adv_lead']},
+  {title:'Прайс — заголовки',keys:['price_eyebrow','price_title','price_lead','for_label','book_btn','se_title','se_note']},
+  {title:'Відгуки — заголовки',keys:['rev_eyebrow','rev_title','rev_lead']},
+  {title:'FAQ — заголовки',keys:['faq_eyebrow','faq_title','faq_lead']},
+  {title:'Підвал і форма',keys:['foot_c_eyebrow','foot_c_title','c_address','c_phone','foot_f_eyebrow','foot_f_title','f_name','f_name_ph','f_phone','f_phone_ph','f_service','f_submit','f_sending','f_error','foot_rights']},
+  {title:'Спливне вікно запису',keys:['m_eyebrow','m_title','m_sub','m_submit','m_ok_title','m_ok_sub','m_ok_btn','lb_hint']}
+];
+const ML=new Set(['usp_title','usp_sub','about_p1','about_p2','about_p3','adv_lead','price_lead','se_note','rev_lead','faq_lead','m_sub','f_error','foot_rights']);
+const LBL={
+  nav_about:'Меню: Про мене',nav_adv:'Меню: Переваги',nav_price:'Меню: Ціни',nav_rev:'Меню: Відгуки',nav_faq:'Меню: FAQ',nav_contact:'Меню: Контакти',
+  usp_eyebrow:'Надзаголовок банера',usp_title:'Головний заголовок (можна <em>…</em>)',usp_sub:'Опис під заголовком',usp_cta1:'Кнопка «Записатися»',usp_cta2:'Кнопка «Читати далі»',usp_badge1:'Бейдж 1 — текст',usp_badge2:'Бейдж 2 — текст',usp_scroll:'Підпис «прокрутити»',ba_before:'До/після — «До»',ba_after:'До/після — «Після»',photo_hero:'Підпис заглушки фото (банер)',
+  hero_hi:'Привітання (курсив)',hero_title:'Заголовок «Про мене»',about_p1:'Абзац 1',about_p2:'Абзац 2',about_p3:'Абзац 3',hero_btn1:'Кнопка 1',hero_btn2:'Кнопка 2',photo_ph:'Підпис заглушки фото (Про мене)',
+  adv_eyebrow:'Надзаголовок',adv_title:'Заголовок',adv_lead:'Підзаголовок',
+  price_eyebrow:'Надзаголовок',price_title:'Заголовок',price_lead:'Підзаголовок',for_label:'Підпис «Для кого:»',book_btn:'Текст кнопки запису',se_title:'Заголовок «Додаткові послуги»',se_note:'Примітка під додатковими',
+  rev_eyebrow:'Надзаголовок',rev_title:'Заголовок',rev_lead:'Підзаголовок',
+  faq_eyebrow:'Надзаголовок',faq_title:'Заголовок',faq_lead:'Підзаголовок',
+  foot_c_eyebrow:'Контакти — надзаголовок',foot_c_title:'Контакти — заголовок',c_address:'Підпис «Адреса»',c_phone:'Підпис «Телефон»',foot_f_eyebrow:'Форма — надзаголовок',foot_f_title:'Форма — заголовок',f_name:'Поле «Імʼя» — підпис',f_name_ph:'Поле «Імʼя» — підказка',f_phone:'Поле «Телефон» — підпис',f_phone_ph:'Поле «Телефон» — підказка',f_service:'Поле «Послуга» — підпис',f_submit:'Кнопка надсилання',f_sending:'Напис «Надсилаємо…»',f_error:'Текст помилки',foot_rights:'Копірайт',
+  m_eyebrow:'Вікно — надзаголовок',m_title:'Вікно — заголовок',m_sub:'Вікно — опис',m_submit:'Вікно — кнопка',m_ok_title:'Успіх — заголовок',m_ok_sub:'Успіх — опис',m_ok_btn:'Успіх — кнопка',lb_hint:'Підказка зуму фото'
+};
+
+/* ---------- render ---------- */
+function ensure(){
+  content.media=content.media||{}; content.contact=content.contact||{};
+  content.advantages=content.advantages||[]; content.services=content.services||[];
+  content.extras=content.extras||[]; content.reviews=content.reviews||[]; content.faq=content.faq||[];
+  content.texts=content.texts||{de:{},ua:{}}; content.texts.de=content.texts.de||{}; content.texts.ua=content.texts.ua||{};
+}
+function render(){
+  const app=$('#app'); app.innerHTML=''; ensure();
+
+  /* IMAGES */
+  { const {d,body}=section('🖼  Логотип і фотографії',true);
+    body.append(fieldImage('Логотип (прозорий PNG)',content.media,'logo'));
+    body.append(fieldImage('Банер «До» (ліва половина)',content.media,'heroBefore'));
+    body.append(fieldImage('Банер «Після» (права половина)',content.media,'heroAfter'));
+    body.append(fieldImage('Фото в блоці «Про мене»',content.media,'aboutPhoto'));
+    app.append(d); }
+
+  /* CONTACTS */
+  { const {d,body}=section('📞  Контакти',false); const c=content.contact;
+    body.append(fieldText('Адреса',c,'address'));
+    const r1=el('div',{class:'row2'}); r1.append(fieldText('Телефон (як показувати)',c,'phone'),fieldText('Телефон для дзвінка (+49…, лише цифри)',c,'phoneHref')); body.append(r1);
+    const r2=el('div',{class:'row2'}); r2.append(fieldText('WhatsApp (як показувати)',c,'whatsapp'),fieldText('WhatsApp номер (цифри без +)',c,'whatsappHref')); body.append(r2);
+    const r3=el('div',{class:'row2'}); r3.append(fieldText('Instagram (як показувати)',c,'instagram'),fieldText('Instagram — посилання',c,'instagramUrl')); body.append(r3);
+    const r4=el('div',{class:'row2'}); r4.append(fieldText('Telegram (як показувати)',c,'telegram'),fieldText('Telegram — посилання',c,'telegramUrl')); body.append(r4);
+    app.append(d); }
+
+  /* ADVANTAGES */
+  { const {d,body}=section('⭐  Переваги в цифрах',false); const list=el('div'); body.append(list);
+    const draw=()=>{ list.innerHTML='';
+      content.advantages.forEach((a,i)=>{ const card=el('div',{class:'card'});
+        const head=el('div',{class:'card-head'}); head.append(el('b',{},'Перевага '+(i+1)));
+        const del=el('button',{class:'btn btn-danger btn-sm',type:'button'},'Видалити'); del.addEventListener('click',()=>{content.advantages.splice(i,1);dirty();draw();}); head.append(del); card.append(head);
+        card.append(fieldText('Число / показник (напр. 7+, 100%, 2000+)',a,'num'));
+        card.append(fieldBi('Підпис під числом',a,'label')); list.append(card); }); };
+    draw(); const add=el('button',{class:'btn btn-ghost btn-sm add-row',type:'button'},'+ Додати перевагу');
+    add.addEventListener('click',()=>{content.advantages.push({num:'0+',label:{de:'',ua:''}});dirty();draw();}); body.append(add); app.append(d); }
+
+  /* SERVICES */
+  { const {d,body}=section('💼  Послуги з фото (прайс)',false);
+    body.append(el('p',{class:'muted'},'Великі картки з фото. Ціну пишіть один раз (напр. «€ 60»). Тривалість — окремо DE/UA (напр. «2 Std.» / «2 год»), можна лишити порожньою.'));
+    const list=el('div'); body.append(list);
+    const draw=()=>{ list.innerHTML='';
+      content.services.forEach((s,i)=>{ const card=el('div',{class:'card'});
+        const head=el('div',{class:'card-head'}); head.append(el('b',{},(s.name&&s.name.de)||s.id||('Послуга '+(i+1))));
+        const del=el('button',{class:'btn btn-danger btn-sm',type:'button'},'Видалити'); del.addEventListener('click',()=>{content.services.splice(i,1);dirty();draw();}); head.append(del); card.append(head);
+        card.append(fieldBi('Назва',s,'name'));
+        s.price=priceStr(s.price);
+        const r=el('div',{class:'row2'}); r.append(fieldText('Ціна (напр. € 60)',s,'price')); r.append(fieldBi('Тривалість (DE / UA)',s,'dur')); card.append(r);
+        card.append(fieldBi('Опис',s,'desc',{multiline:true}));
+        card.append(fieldImage('Фото послуги',s,'img'));
+        list.append(card); }); };
+    draw(); const add=el('button',{class:'btn btn-ghost btn-sm add-row',type:'button'},'+ Додати послугу');
+    add.addEventListener('click',()=>{content.services.push({id:'svc-'+Date.now().toString(36),img:'',name:{de:'',ua:''},price:'',dur:{de:'',ua:''},desc:{de:'',ua:''}});dirty();draw();}); body.append(add); app.append(d); }
+
+  /* EXTRAS */
+  { const {d,body}=section('➕  Додаткові послуги (без фото)',false); const list=el('div'); body.append(list);
+    const draw=()=>{ list.innerHTML='';
+      content.extras.forEach((s,i)=>{ const card=el('div',{class:'card'});
+        const head=el('div',{class:'card-head'}); head.append(el('b',{},(s.name&&s.name.de)||('Послуга '+(i+1))));
+        const del=el('button',{class:'btn btn-danger btn-sm',type:'button'},'Видалити'); del.addEventListener('click',()=>{content.extras.splice(i,1);dirty();draw();}); head.append(del); card.append(head);
+        card.append(fieldBi('Назва',s,'name'));
+        s.price=priceStr(s.price); card.append(fieldText('Ціна (напр. € 10 або + € 10)',s,'price'));
+        card.append(fieldBi('Опис',s,'desc',{multiline:true})); list.append(card); }); };
+    draw(); const add=el('button',{class:'btn btn-ghost btn-sm add-row',type:'button'},'+ Додати послугу');
+    add.addEventListener('click',()=>{content.extras.push({id:'ex-'+Date.now().toString(36),name:{de:'',ua:''},price:'',desc:{de:'',ua:''}});dirty();draw();}); body.append(add); app.append(d); }
+
+  /* REVIEWS */
+  { const {d,body}=section('💬  Відгуки',false); const list=el('div'); body.append(list);
+    const draw=()=>{ list.innerHTML='';
+      content.reviews.forEach((rv,i)=>{ const card=el('div',{class:'card'});
+        const head=el('div',{class:'card-head'}); head.append(el('b',{},rv.name||('Відгук '+(i+1))));
+        const del=el('button',{class:'btn btn-danger btn-sm',type:'button'},'Видалити'); del.addEventListener('click',()=>{content.reviews.splice(i,1);dirty();draw();}); head.append(del); card.append(head);
+        const r=el('div',{class:'row2'}); r.append(fieldText('Імʼя',rv,'name'),fieldText('Місто',rv,'city')); card.append(r);
+        card.append(fieldBi('Текст відгуку',rv,'text',{multiline:true})); list.append(card); }); };
+    draw(); const add=el('button',{class:'btn btn-ghost btn-sm add-row',type:'button'},'+ Додати відгук');
+    add.addEventListener('click',()=>{content.reviews.push({name:'',city:'',text:{de:'',ua:''}});dirty();draw();}); body.append(add); app.append(d); }
+
+  /* FAQ */
+  { const {d,body}=section('❓  Питання та відповіді (FAQ)',false); const list=el('div'); body.append(list);
+    const draw=()=>{ list.innerHTML='';
+      content.faq.forEach((f,i)=>{ const card=el('div',{class:'card'});
+        const head=el('div',{class:'card-head'}); head.append(el('b',{},'Питання '+(i+1)));
+        const del=el('button',{class:'btn btn-danger btn-sm',type:'button'},'Видалити'); del.addEventListener('click',()=>{content.faq.splice(i,1);dirty();draw();}); head.append(del); card.append(head);
+        card.append(fieldBi('Питання',f,'q')); card.append(fieldBi('Відповідь',f,'a',{multiline:true})); list.append(card); }); };
+    draw(); const add=el('button',{class:'btn btn-ghost btn-sm add-row',type:'button'},'+ Додати питання');
+    add.addEventListener('click',()=>{content.faq.push({q:{de:'',ua:''},a:{de:'',ua:''}});dirty();draw();}); body.append(add); app.append(d); }
+
+  /* TEXTS */
+  { const {d,body}=section('✏️  Усі тексти сайту',false);
+    TEXT_GROUPS.forEach(g=>{ body.append(el('div',{class:'grp-title'},g.title));
+      g.keys.forEach(k=>{ const f=el('div',{class:'field'}); f.append(el('label',{class:'lbl',html:LBL[k]||k}));
+        const grid=el('div',{class:'bi'});
+        const de=el('div'); const di=ML.has(k)?el('textarea'):el('input',{type:'text'}); di.value=content.texts.de[k]!=null?content.texts.de[k]:''; di.addEventListener('input',()=>{content.texts.de[k]=di.value;dirty();}); de.append(el('span',{class:'tag'},'DE'),di);
+        const ua=el('div'); const ui=ML.has(k)?el('textarea'):el('input',{type:'text'}); ui.value=content.texts.ua[k]!=null?content.texts.ua[k]:''; ui.addEventListener('input',()=>{content.texts.ua[k]=ui.value;dirty();}); ua.append(el('span',{class:'tag'},'UA'),ui);
+        grid.append(de,ua); f.append(grid); body.append(f); }); });
+    app.append(d); }
+
+  clean();
+}
+
+/* ---------- save ---------- */
+$('#saveBtn').addEventListener('click', async ()=>{
+  const btn=$('#saveBtn'); btn.disabled=true; btn.textContent='Збереження…';
+  // normalize service/extra prices to plain strings
+  (content.services||[]).forEach(s=>s.price=priceStr(s.price));
+  (content.extras||[]).forEach(s=>s.price=priceStr(s.price));
+  try{
+    const r=await fetch('/api/content',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(content)});
+    if(r.ok){ clean(); toast('Збережено ✓ Зміни вже на сайті'); }
+    else if(r.status===401){ toast('Сесія завершилась, увійдіть знову',true); setTimeout(()=>location.reload(),1500); }
+    else { const j=await r.json().catch(()=>({})); toast(j.error||'Помилка збереження',true); }
+  }catch(e){ toast('Помилка зʼєднання',true); }
+  btn.disabled=false; btn.textContent='Зберегти зміни';
+});
+window.addEventListener('beforeunload',e=>{ if(isDirty){ e.preventDefault(); e.returnValue=''; } });
+
+/* ---------- boot ---------- */
+async function start(){
+  const r=await fetch('/api/content',{cache:'no-store'});
+  content=await r.json();
+  $('#loginView').style.display='none'; $('#dashView').style.display='block';
+  render();
+}
+(async()=>{ if(await checkAuth()) start(); })();
+</script>
+</body>
+</html>
